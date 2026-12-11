@@ -5,11 +5,11 @@
     ╚══════════════════════════════════════════════════════════════════════════════════════════════════╝
 -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,25:764ba2,50:f093fb,75:764ba2,100:667eea&height=210&section=header&text=Vandan%20Sharma&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Systems%20%26%20Applied%20AI%20%E2%80%A2%20Distributed%20Infrastructure%20%E2%80%A2%20Quantitative%20Research&descSize=16&descAlignY=57&descColor=ffffff"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,25:764ba2,50:f093fb,75:764ba2,100:667eea&height=210&section=header&text=Vandan%20Sharma&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Systems%20%E2%80%A2%20Applied%20AI%20%E2%80%A2%20Distributed%20Infrastructure%20%E2%80%A2%20Quantitative%20Research&descSize=16&descAlignY=57&descColor=ffffff"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1200&color=667EEA&center=true&vCenter=true&multiline=true&repeat=false&width=820&height=75&lines=Engineering+the+invisible.;Building+systems+that+connect%2C+communicate%2C+and+reason+under+constraints.)](https://vandan-portfolio-website-one.vercel.app/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=667EEA&center=true&vCenter=true&multiline=true&repeat=false&width=900&height=70&lines=Engineering+the+invisible.;Systems+that+connect%2C+communicate%2C+and+reason+under+constraints.)](https://vandan-portfolio-website-one.vercel.app/)
 
 <br>
 
@@ -36,7 +36,7 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/अध्याय_2_•_श्लोक_47-764ba2?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/BHAGAVAD_GITA_%E2%80%A2_2.47-764ba2?style=flat-square&labelColor=0d1117"/>
 
 ### कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। <br> मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥
 
@@ -67,12 +67,12 @@
 
 ### 🧠 Approach
 
-I build research-driven systems where **constraints shape the architecture** — whether that constraint is a severed network, a noisy acoustic channel, a `1 MiB` memory ceiling, or a 64-byte cache line.
+I build research-driven systems where **constraints shape the architecture** — whether that constraint is a severed network, a noisy acoustic channel, analog crossbar noise, a `1 MiB` memory ceiling, or a 64-byte cache line.
 
 My work sits at the intersection of:
 - **Distributed & Cryptographic Infrastructure** — local-first replication, Raft consensus, tamper-evident provenance DAGs
-- **Applied AI & Program Synthesis** — SMT-verified search pruning, model compression, causal inference
-- **Quantitative & Signal Systems** — systematic alpha research, low-latency engines, software-defined DSP
+- **Applied AI, Hardware & Verification** — analog in-memory computing simulation, SMT-verified program synthesis, model compression, causal inference
+- **Quantitative & Signal Systems** — systematic alpha research, low-latency engines, passive OSINT fingerprinting, software-defined DSP
 
 *Built with curiosity. Tested against reality.*
 
@@ -87,7 +87,7 @@ education: B.Tech CSE (AI & ML), VIT Pune
            CGPA 8.9/10 (2024 – 2028)
 role:      Research Consultant @ WorldQuant BRAIN
            (Promoted from Gold Level · Jun 2026 – Present)
-research:  IEEE WiCOMM 2026 · iJRASET '25
+research:  IEEE WiCOMM 2026 · iJRASET '25 · Zenodo DOI
 patent:    GreenLoop Smart Composting Unit (2026)
 benchmark: OpenAI Parameter Golf — Global Rank 20
 lab:       vandan-portfolio-website-one.vercel.app
@@ -118,6 +118,7 @@ fuel:      Endless chai
 | **📈 WorldQuant BRAIN** | **Research Consultant** (promoted from Gold Level, Jun 2026 – Present). Eligible to deploy live alpha signals to WorldQuant's **$10B+ AUM** systematic trading infrastructure; led Team *VaNam* to **Top 20% globally** in IQC 2026 Stage 1. |
 | **📡 IEEE WiCOMM 2026** | **Accepted Research Paper (Paper 161)** — *Whisper-Net: Covert Near-Ultrasonic Software-Defined Acoustic Communication* (6-author team). |
 | **🗜️ OpenAI Parameter Golf** | **Global Rank 20 (peak · Record Track)** · Score `1.2392` — compressed a `26.5M`-parameter language model to **`10.9 MB`** using Quantization-Aware Training (QAT) & Zstandard. |
+| **⚡ Zenodo Archived Software** | **Project Advaita** ([`DOI: 10.5281/zenodo.21855200`](https://doi.org/10.5281/zenodo.21855200)) — Hardware-aware digital twin & feasibility engine for Analog In-Memory Computing (PCM/RRAM crossbars). |
 | **📜 Published Patent (2026)** | **GreenLoop** — IoT-enabled smart composting unit featuring ESP32 telemetry, sensor fusion, and a real-time monitoring dashboard. |
 | **📄 Published Paper (Nov 2025)** | **Predictive Cursor System** — adaptive UI prediction engine published in *iJRASET*, Vol. 12. |
 
@@ -126,166 +127,103 @@ fuel:      Endless chai
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-<!--                                   SELECTED SYSTEMS                                               -->
+<!--                                 OPEN-SOURCE FLAGSHIPS                                            -->
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-## 🏗️ Selected Systems
+## 🔓 Open-Source Systems
 
-*Explore interactive 3D/2D system specimens and full case studies at [**vandan-portfolio-website-one.vercel.app**](https://vandan-portfolio-website-one.vercel.app/)*
+*Public repositories with full source code, benchmarks, test suites, and technical manuscripts.*
 
 </div>
 
 <br>
 
 <!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
-<!--                                        01. INDRA                                                 -->
+<!--                                        01. ADVAITA                                               -->
 <!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
 
-### 01 · 🌩️ Project INDRA — Sovereign Local-First Distributed Replication Runtime
+### 01 · 🔬 Project Advaita — Analog In-Memory Computing Digital Twin & Feasibility Engine
 
-<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Radix--16_Merkle_DAG-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/SQLite_WAL-764ba2?style=flat-square"/> <img src="https://img.shields.io/badge/467_Tests_Passing-238636?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/IBM_AIHWKit-PyTorch_2.x-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/PCM_%2F_RRAM_Crossbar-764ba2?style=flat-square"/> <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21855200-238636?style=flat-square"/>
 
-> *"Connection is optional. Consistency isn't."*
+A hardware-aware compilation and simulation framework evaluating whether PyTorch models can survive physical quantization, ADC/DAC noise, and 365-day non-volatile memory drift before committing to analog crossbar silicon.
 
-A zero-cloud, local-first replication runtime built to preserve cryptographically signed operations across arbitrary disconnections and reconcile state automatically when connectivity returns.
+- **Compiler & Feasibility Engine:** Maps `nn.Linear` / `nn.Conv2d` layers to PCM/RRAM crossbar tiles (`convert_to_analog()`), profiles tile/ADC/DAC overhead, simulates 365-day NVM thermodynamic drift, and generates `GO / MODIFY / NO-GO` deployment audits.
+- **Scientific Rigor:** Every figure is classified in `ADVAITA_TRUTH_TABLE.md` across explicit **PROVEN / SIMULATED / HYPOTHESIS** tiers — zero unverified hardware claims.
 
-- **Multi-Institution Scale:** Architected for **12 institutions (48 edge nodes)**, achieving a **91.7% operational cost reduction** vs. cloud-dependent alternatives.
-- **Core Mechanisms:** Radix-16 Merkle DAG anti-entropy, crash-safe binary WAL framing, BLAKE3 content addressing, Ed25519 operation signing, and DTN store-and-forward mesh sync.
+[![Advaita Repo](https://img.shields.io/badge/🔗_View_Repository-667eea?style=for-the-badge&logo=github)](https://github.com/DevWizard-Vandan/Advaita)
+[![Zenodo DOI](https://img.shields.io/badge/📄_Zenodo_DOI-238636?style=for-the-badge)](https://doi.org/10.5281/zenodo.21855200)
+
+<br>
+
+---
+
+<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
+<!--                                        02. GHOSTSIG                                              -->
+<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
+
+### 02 · 👻 GhostSig — Passive OSINT Platform for Coordinated Inauthentic Behavior
+
+<img src="https://img.shields.io/badge/Python_3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Redpanda_%2F_Kafka-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/PostgreSQL_%2B_pgvector-764ba2?style=flat-square"/> <img src="https://img.shields.io/badge/44%2F44_Tests_Passing-238636?style=flat-square"/> <img src="https://img.shields.io/badge/0.9931_Campaign_Confidence-f093fb?style=flat-square"/>
+
+Detects coordinated inauthentic behavior (CIB) networks purely via **content-agnostic, zero-PII behavioral metadata fingerprinting** — timing cadence, cross-platform rhythm, linguistic entropy, and device echoes.
+
+- **End-to-End Streaming Stack:** Collectors (GDELT / X / Reddit) → Redpanda → PostgreSQL 16 + `pgvector` → Temporal/Entropy Encoders → HDBSCAN + UMAP → Adversarial XGBoost → Operator Attribution + JSON/PDF Evidence Cards → 10-endpoint FastAPI + Streamlit Analyst Dashboard.
+- **Measured Validation:** **44 / 44 automated tests passing**; detected a **57-account IRA-like campaign at `0.9931` confidence** with `< 60s` local Docker spin-up.
 
 <details>
-<summary><b>📐 Architecture Overview</b></summary>
+<summary><b>📐 Streaming & Attribution Pipeline</b></summary>
 <br>
 
 ```mermaid
 flowchart LR
-    subgraph EdgeA["Edge Node A (Offline-Capable)"]
-        WAL_A["Crash-Safe Binary WAL<br/>SQLite WAL"]
-        DAG_A["Radix-16 Merkle DAG<br/>BLAKE3 + Ed25519"]
-        WAL_A --> DAG_A
-    end
+    COL["Collectors<br/>GDELT / X / Reddit"] --> RP[("Redpanda<br/>Kafka")]
+    RP --> PG[("PostgreSQL 16<br/>+ pgvector")]
+    PG --> FE["Temporal & Entropy<br/>Encoders"]
+    FE --> CL["HDBSCAN + UMAP<br/>Clustering"]
+    CL --> ADV["Adversarial<br/>XGBoost Scorer"]
+    ADV --> ATTR["Operator Linker<br/>JSON + PDF Evidence"]
+    ATTR --> UI["FastAPI + Streamlit<br/>Analyst Cockpit"]
 
-    subgraph Mesh["DTN Store-and-Forward Mesh"]
-        SYNC["Merkle Anti-Entropy<br/>Delta Reconciliation"]
-    end
-
-    subgraph EdgeB["Edge Node B (Peer Institution)"]
-        DAG_B["Radix-16 Merkle DAG<br/>Signed Op Verification"]
-        WAL_B["Local State Store"]
-        DAG_B --> WAL_B
-    end
-
-    DAG_A <-->|Intermittent Link| SYNC
-    SYNC <-->|Signed Deltas| DAG_B
-
-    style EdgeA fill:#161b22,stroke:#667eea,color:#fff
-    style Mesh fill:#161b22,stroke:#f093fb,color:#fff
-    style EdgeB fill:#161b22,stroke:#764ba2,color:#fff
+    style RP fill:#667eea,color:#fff
+    style ADV fill:#f093fb,color:#000
+    style ATTR fill:#764ba2,color:#fff
 ```
 
 </details>
 
-<!-- TODO: Replace the Repository link below with your exact INDRA repo URL -->
-[![Case Study](https://img.shields.io/badge/🌐_Interactive_Case_Study-667eea?style=for-the-badge)](https://vandan-portfolio-website-one.vercel.app/)
-[![Repo](https://img.shields.io/badge/🔗_View_Code-161b22?style=for-the-badge&logo=github)](https://github.com/DevWizard-Vandan?tab=repositories)
+[![GhostSig Repo](https://img.shields.io/badge/🔗_View_Repository-764ba2?style=for-the-badge&logo=github)](https://github.com/DevWizard-Vandan/ghostsig)
 
 <br>
 
 ---
 
 <!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
-<!--                                     02. KARYAPHALA                                               -->
+<!--                                       03. SIREN-ZIP                                              -->
 <!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
 
-### 02 · ⚖️ Project Kāryaphala — Cryptographic Evidence Layer for Autonomous AI Agents
+### 03 · 🎞️ Siren-Zip — Compact Video Archival Research & SIREN-VLC Player
 
-<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/AWS_Nitro_Enclaves-764ba2?style=flat-square"/> <img src="https://img.shields.io/badge/RFC_6962_Merkle_DAG-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/Causal_Inference_(DiD)-f093fb?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python_3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/19.95%25_Archive_Size-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/43.45_dB_PSNR_%7C_96.02_VMAF-764ba2?style=flat-square"/> <img src="https://img.shields.io/badge/SIREN--VLC_%2B_WebGPU-f093fb?style=flat-square"/> <img src="https://img.shields.io/badge/8--Page_IEEEtran_Paper-238636?style=flat-square"/>
 
-> *"Trace the consequence. Question the evidence."*
+An archival compression workbench and offline desktop player (**SIREN-VLC**) built around a single fail-closed standard: complete `.neura` archive bytes (video, residual/neural payloads, copied audio, manifests) must stay **`≤ 30%` of the already-compressed source** while clearing `RGB PSNR ≥ 40 dB` and `VMAF ≥ 95`.
 
-A signed provenance and causal verification layer for autonomous AI agent transactions — engineered with formal verification principles, dispute handling, and an explicit ability to **abstain** when evidence is statistically insufficient.
+- **Measured Benchmarks:** Achieved **`19.95%` archive footprint** at **`43.45 dB` RGB PSNR / `96.02` VMAF** on 720p60 benchmarks (with full 8-page IEEEtran manuscript, live WebSocket neural broadcaster, and experimental WebGPU viewer).
+- **Honest Negative Result:** Explicitly documents matched-budget experiments where native AV1 (`42.29 dB`) outperformed the neural residual prototype (`40.64 dB`) at identical byte budgets.
 
-- **Tamper-Proof Provenance:** Integrates Ed25519 signing chains, RFC 6962 Merkle DAGs, append-only audit logs, and modeled **AWS Nitro Enclave PCR attestation**.
-- **Causal Analytics Cockpit:** Real-time telemetry visualization paired with a Difference-in-Differences (DiD) causal inference engine enforcing strict `p ≤ 0.009` null rejection.
-
-<details>
-<summary><b>📐 Evidence & Causal Pipeline</b></summary>
-<br>
-
-```mermaid
-flowchart LR
-    OB["1. Obligation"] --> ACT["2. Agent Action<br/>Ed25519 Signed"]
-    ACT --> OBS["3. Observation<br/>RFC 6962 Merkle DAG"]
-    OBS --> ATT["4. Enclave Attestation<br/>AWS Nitro PCR Model"]
-    ATT --> CI["5. Causal Engine (DiD)<br/>Strict p ≤ 0.009"]
-    CI -->|Verified| VER["Signed Verdict"]
-    CI -->|Insufficient / Contradicted| ABS["Explicit Abstention"]
-
-    style ACT fill:#667eea,color:#fff
-    style OBS fill:#764ba2,color:#fff
-    style CI fill:#f093fb,color:#000
-```
-
-</details>
-
-<!-- TODO: Replace the Repository link below with your exact Kāryaphala repo URL -->
-[![Case Study](https://img.shields.io/badge/🌐_Interactive_Case_Study-764ba2?style=for-the-badge)](https://vandan-portfolio-website-one.vercel.app/)
-[![Repo](https://img.shields.io/badge/🔗_View_Code-161b22?style=for-the-badge&logo=github)](https://github.com/DevWizard-Vandan?tab=repositories)
+[![Siren-Zip Repo](https://img.shields.io/badge/🔗_View_Repository-f093fb?style=for-the-badge&logo=github)](https://github.com/DevWizard-Vandan/Siren-Zip)
 
 <br>
 
 ---
 
 <!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
-<!--                                     03. DCPA -> PRAXIS                                           -->
+<!--                                 04. HFT STACK (TITAN + VAJRA)                                    -->
 <!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
 
-### 03 · 🧬 DCPA → PRAXIS (ATAI) — Proof-Directed Program Synthesis & Representation Learning
-
-<img src="https://img.shields.io/badge/100%25_Safe_Rust-000000?style=flat-square&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/cvc5_SMT_Verified-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/82.9%25_Search_Pruning-f093fb?style=flat-square"/> <img src="https://img.shields.io/badge/Memory_<1_MiB-764ba2?style=flat-square"/>
-
-> *"When search fails, change the representation."*
-
-A research progression from proof-directed program synthesis in `100% safe Rust` to representation learning in bounded, interactive microworlds.
-
-- **Sound Pruning Under Strict Bounds:** Discovers domain reductions under a strict **`1 MiB` memory ceiling**, achieving **82.9% search space pruning** (`275` vs. `1,609` evaluations) with **zero unsound pruning**, formally verified against the `cvc5` SMT solver (SyGuS 2.1 / Regular Tree Grammars).
-- **AGI-Adjacent Reasoning:** Extends into **ARC-AGI-2** grid representation inference (connected components, structural perception) and interactive microworlds (PRAXIS).
-
-<!-- TODO: Replace the Repository link below with your exact DCPA / PRAXIS repo URL -->
-[![Case Study](https://img.shields.io/badge/🌐_Interactive_Case_Study-f093fb?style=for-the-badge)](https://vandan-portfolio-website-one.vercel.app/)
-[![Repo](https://img.shields.io/badge/🔗_View_Code-161b22?style=for-the-badge&logo=github)](https://github.com/DevWizard-Vandan?tab=repositories)
-
-<br>
-
----
-
-<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
-<!--                                 04. WHISPER-NET & LITHOS                                         -->
-<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
-
-### 04 · 📡 Whisper-Net & LITHOS — Acoustic & Adaptive Physical-Medium Communications
-
-<img src="https://img.shields.io/badge/IEEE_WiCOMM_2026-Paper_161-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/OFDM_%2F_FSK_%2F_BPSK-764ba2?style=flat-square"/> <img src="https://img.shields.io/badge/Reed--Solomon_%2B_Viterbi-f093fb?style=flat-square"/>
-
-> *"A message hidden in sound. Learn the channel, recover the signal."*
-
-- **Whisper-Net (*Accepted · IEEE WiCOMM 2026*):** Covert near-ultrasonic software-defined acoustic communication combining layered encryption, adaptive OFDM/FSK modulation, Reed–Solomon FEC, and psychoacoustic masking.
-- **LITHOS:** Adaptive physical-medium modem exploring channel sounding, synchronization, MMSE/DFE equalization, and Viterbi decoding over distorted channels with WAV loopback verification.
-
-<!-- TODO: Replace the Repository link below with your exact Whisper-Net / LITHOS repo URL -->
-[![Research & Case Study](https://img.shields.io/badge/🌐_Research_%26_Case_Study-667eea?style=for-the-badge)](https://vandan-portfolio-website-one.vercel.app/)
-[![Repo](https://img.shields.io/badge/🔗_View_Code-161b22?style=for-the-badge&logo=github)](https://github.com/DevWizard-Vandan?tab=repositories)
-
-<br>
-
----
-
-<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
-<!--                                 05. HFT STACK (TITAN + VAJRA)                                    -->
-<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
-
-### 05 · ⚡ Titan + ⚔️ Vajra — Complete HFT & Distributed Storage Stack
+### 04 · ⚡ Titan + ⚔️ Vajra — Complete HFT & Distributed Storage Stack
 
 <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/12.8M_matches%2Fsec-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/P99:_~200ns-f093fb?style=flat-square"/> <img src="https://img.shields.io/badge/Raft_%2B_HNSW_%2B_WAL-764ba2?style=flat-square"/>
 
@@ -294,12 +232,12 @@ Two complementary first-principles Rust engines spanning both extremes of system
 | Dimension | **⚔️ VAJRA** *(Distributed Vector DB)* | **⚡ TITAN** *(HFT Matching Engine)* |
 |:---|:---|:---|
 | **Constraint** | Network-bound · Consensus correctness | CPU-bound · Cache-line performance |
-| **Core Architecture** | Raft (PreVote, pipelined AppendEntries), fsync WAL, CoW snapshots, custom HNSW (`M=16, ef=200`) | Lock-free SPSC LMAX Disruptor ring buffer (128B padded), 64B cache-aligned Order struct, pre-allocated pool, fixed-point `u64` math |
+| **Architecture** | Raft (PreVote, pipelined AppendEntries), fsync WAL, CoW snapshots, custom HNSW (`M=16, ef=200`) | Lock-free SPSC LMAX Disruptor ring buffer (128B padded), 64B cache-aligned Order struct, pre-allocated pool, fixed-point `u64` math |
 | **Concurrency** | Async Rust (Tokio) + gRPC | Isolated single-core (`SCHED_FIFO`) + RDTSC / HdrHistogram |
 | **Benchmarks** | ~99% Recall@1 at sub-ms P99 · Chaos-tested | **12.6M inserts/sec** · **12.8M matches/sec** · **~200ns P99** |
 
 <details>
-<summary><b>📐 Architecture Diagrams (Vajra + Titan) & Raft Log Matching Invariant</b></summary>
+<summary><b>📐 Architecture Diagram & Raft Log Matching Invariant</b></summary>
 <br>
 
 ```mermaid
@@ -335,24 +273,90 @@ $$\forall \, i > 0 : \quad \text{log}[i].\text{term} = \text{peer}[i].\text{term
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
+<!--                              PRIVATE & RESEARCH FLAGSHIPS                                        -->
+<!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+## 🔒 Research & Private Systems
+
+*Active research & pre-release systems. Full interactive 3D/2D architecture case studies live at [**vandan-portfolio-website-one.vercel.app**](https://vandan-portfolio-website-one.vercel.app/) — repository access available on request for recruiters and researchers.*
+
+</div>
+
+<br>
+
+### 🌩️ Project INDRA — Sovereign Local-First Distributed Replication Runtime
+
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Radix--16_Merkle_DAG-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/SQLite_WAL-764ba2?style=flat-square"/> <img src="https://img.shields.io/badge/467_Tests_Passing-238636?style=flat-square"/>
+
+> *"Connection is optional. Consistency isn't."*
+
+Zero-cloud local-first replication runtime built with Radix-16 Merkle DAG anti-entropy, crash-safe binary WAL framing, BLAKE3 content addressing, Ed25519 signing, and DTN store-and-forward mesh sync. Architected for **12 institutions (48 edge nodes)** with a **91.7% operational cost reduction** vs. cloud alternatives.
+
+[![Case Study](https://img.shields.io/badge/🌐_Interactive_Case_Study-667eea?style=for-the-badge)](https://vandan-portfolio-website-one.vercel.app/)
+[![Private](https://img.shields.io/badge/🔒_Private_Repo-Request_Access-161b22?style=for-the-badge&logo=github)](mailto:vandan.sharma06@gmail.com?subject=Code%20Access%20Request%20-%20Project%20INDRA)
+
+<br>
+
+### ⚖️ Project Kāryaphala — Cryptographic Evidence Layer for Autonomous AI Agents
+
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/AWS_Nitro_Enclaves-764ba2?style=flat-square"/> <img src="https://img.shields.io/badge/RFC_6962_Merkle_DAG-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/Causal_Inference_(DiD)-f093fb?style=flat-square"/>
+
+> *"Trace the consequence. Question the evidence."*
+
+Signed provenance & verification layer for autonomous AI agent transactions integrating Ed25519 signing chains, RFC 6962 Merkle DAGs, modeled AWS Nitro Enclave PCR attestation, and a DiD causal inference cockpit enforcing strict `p ≤ 0.009` null rejection with explicit abstention under insufficient evidence.
+
+[![Case Study](https://img.shields.io/badge/🌐_Interactive_Case_Study-764ba2?style=for-the-badge)](https://vandan-portfolio-website-one.vercel.app/)
+[![Private](https://img.shields.io/badge/🔒_Private_Repo-Request_Access-161b22?style=for-the-badge&logo=github)](mailto:vandan.sharma06@gmail.com?subject=Code%20Access%20Request%20-%20Project%20Karyaphala)
+
+<br>
+
+### 🧬 DCPA → PRAXIS (ATAI) — Proof-Directed Program Synthesis & Representation Learning
+
+<img src="https://img.shields.io/badge/100%25_Safe_Rust-000000?style=flat-square&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/cvc5_SMT_Verified-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/82.9%25_Search_Pruning-f093fb?style=flat-square"/> <img src="https://img.shields.io/badge/Memory_<1_MiB-764ba2?style=flat-square"/>
+
+> *"When search fails, change the representation."*
+
+Adaptive program synthesis engine in `100% safe Rust` operating under a strict `1 MiB` memory ceiling — achieving **82.9% search space pruning** (`275` vs. `1,609` evaluations) with **zero unsound pruning**, formally verified against `cvc5` (SyGuS 2.1 / Regular Tree Grammars), extending into ARC-AGI-2 grid representation inference and interactive microworlds.
+
+[![Case Study](https://img.shields.io/badge/🌐_Interactive_Case_Study-f093fb?style=for-the-badge)](https://vandan-portfolio-website-one.vercel.app/)
+[![Private](https://img.shields.io/badge/🔒_Private_Repo-Request_Access-161b22?style=for-the-badge&logo=github)](mailto:vandan.sharma06@gmail.com?subject=Code%20Access%20Request%20-%20DCPA%20%2F%20PRAXIS)
+
+<br>
+
+### 📡 Whisper-Net & LITHOS — Acoustic & Adaptive Physical-Medium Communications
+
+<img src="https://img.shields.io/badge/IEEE_WiCOMM_2026-Paper_161-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/OFDM_%2F_FSK_%2F_BPSK-764ba2?style=flat-square"/> <img src="https://img.shields.io/badge/Reed--Solomon_%2B_Viterbi-f093fb?style=flat-square"/>
+
+> *"A message hidden in sound. Learn the channel, recover the signal."*
+
+**Whisper-Net** (*Accepted · IEEE WiCOMM 2026, Paper 161*): covert near-ultrasonic software-defined acoustic communication with layered encryption, adaptive OFDM/FSK, Reed–Solomon FEC, and psychoacoustic masking. Paired with **LITHOS**, an adaptive physical-medium modem with channel sounding, MMSE/DFE equalization, and Viterbi decoding.
+
+[![Research Overview](https://img.shields.io/badge/🌐_Research_Overview-667eea?style=for-the-badge)](https://vandan-portfolio-website-one.vercel.app/)
+[![Private](https://img.shields.io/badge/🔒_Private_Repo-Under_Publication-161b22?style=for-the-badge&logo=github)](mailto:vandan.sharma06@gmail.com?subject=Research%20Inquiry%20-%20Whisper-Net)
+
+<br>
+
+---
+
+<!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
 <!--                                      THE WORKBENCH                                               -->
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-## 🧪 From the Workbench
+## 🧪 More From the Workbench
 
 </div>
 
 | Project | Domain | Summary |
 |:---|:---|:---|
-| [**Advaita**](https://github.com/DevWizard-Vandan/advaita-docs) | Hardware-Aware AI | AIMC Compiler SDK & hardware-aware benchmark suite |
 | [**Ritam**](https://github.com/DevWizard-Vandan/ritam) | Quantitative AI | Self-improving multi-agent system for Nifty 50 forecasting (sentiment, analog matching, RL) |
+| [**Predictive Cursor**](https://github.com/DevWizard-Vandan/Predictive-Cursor-Behaviour) | Published ML Research | Adaptive UI intent-prediction engine (*iJRASET*, Vol. 12, Nov. 2025) |
 | [**TRIYANTRA**](https://vandan-portfolio-website-one.vercel.app/) | Native Inference | Low-overhead native ML inference runtime |
 | [**MAHAKAL**](https://vandan-portfolio-website-one.vercel.app/) | Efficient Compute | High-efficiency computational kernel experiments |
-| [**Siren-Zip**](https://vandan-portfolio-website-one.vercel.app/) | Neural Compression | Learned compression experiments |
 | [**MATRA**](https://vandan-portfolio-website-one.vercel.app/) | Mobile Perception | Edge sensing & on-device perception |
-| [**Predictive Cursor**](https://github.com/DevWizard-Vandan/Predictive-Cursor-Behaviour) | Published ML Research | Adaptive UI intent-prediction engine (*iJRASET*, Vol. 12, Nov. 2025) |
 
 <br>
 
@@ -380,8 +384,8 @@ $$\forall \, i > 0 : \quad \text{log}[i].\text{term} = \text{peer}[i].\text{term
 |:---|:---|
 | **🔧 Systems & Distributed** | Rust (Tokio, Lock-Free DS, LMAX Disruptor), C/C++, Raft Consensus, Local-First CRDTs, SQLite WAL, Binary WAL Framing, `io_uring`, gRPC |
 | **🔐 Verification & Provenance** | `cvc5` SMT Solver, SyGuS 2.1, Regular Tree Grammars, Radix-16 & RFC 6962 Merkle DAGs, BLAKE3, Ed25519, AWS Nitro Enclaves |
-| **🧠 AI / ML & Quant** | PyTorch, Transformer Compression (QAT, Zstandard), Quantitative Factor Modeling, Causal Inference (DiD), Vector Search (HNSW), Econometrics |
-| **📡 Signal & Data** | DSP (OFDM, FSK, BPSK, MMSE/DFE, Viterbi, Reed–Solomon), PostgreSQL, DuckDB, Redis, Docker, Kubernetes, AWS, GCP |
+| **🧠 AI / ML, Hardware & Quant** | PyTorch, IBM AIHWKit (PCM/RRAM Crossbars), Transformer Compression (QAT, Zstandard), Quantitative Factor Modeling, Causal Inference (DiD), HNSW |
+| **📡 Signal, OSINT & Data** | DSP (OFDM, FSK, BPSK, MMSE/DFE, Viterbi, Reed–Solomon), Redpanda/Kafka, PostgreSQL + `pgvector`, DuckDB, Redis, FastAPI, Docker, Kubernetes |
 
 </div>
 
@@ -406,12 +410,8 @@ $$\forall \, i > 0 : \quad \text{log}[i].\text{term} = \text{peer}[i].\text{term
 
 <br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DevWizard-Vandan&bg_color=0d1117&color=667eea&line=764ba2&point=f093fb&area=true&area_color=667eea&hide_border=true" width="95%"/>
-
-<br><br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=DevWizard-Vandan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&include_all_commits=true&count_private=true" height="175"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevWizard-Vandan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&text_color=c9d1d9&langs_count=8" height="175"/>
+<img src="https://github-stats-extended.vercel.app/api?username=DevWizard-Vandan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&include_all_commits=true" height="175"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=DevWizard-Vandan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&text_color=c9d1d9&langs_count=8" height="175"/>
 
 <br><br>
 
