@@ -1,38 +1,35 @@
 <!--
     ╔══════════════════════════════════════════════════════════════════════════════════════════════════╗
-    ║                                                                                                  ║
-    ║     This profile is a carefully constructed experience.                                         ║
-    ║     Every element has been considered. Every pixel has purpose.                                 ║
-    ║                                                                                                  ║
+    ║     Vandan Sharma — Systems & Applied AI                                                        ║
+    ║     Engineering the invisible. Built with curiosity, tested against reality.                    ║
     ╚══════════════════════════════════════════════════════════════════════════════════════════════════╝
 -->
 
-<!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-<!--                                     ANIMATED HEADER                                              -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,25:764ba2,50:f093fb,75:764ba2,100:667eea&height=220&section=header&text=Vandan%20Sharma&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Systems%20Architect%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20High-Frequency%20Infrastructure&descSize=16&descAlignY=55&descColor=ffffff"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,25:764ba2,50:f093fb,75:764ba2,100:667eea&height=210&section=header&text=Vandan%20Sharma&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Systems%20%26%20Applied%20AI%20%E2%80%A2%20Distributed%20Infrastructure%20%E2%80%A2%20Quantitative%20Research&descSize=16&descAlignY=57&descColor=ffffff"/>
 
 <div align="center">
 
-<!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-<!--                                   TYPING ANIMATION                                               -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1200&color=667EEA&center=true&vCenter=true&multiline=true&repeat=false&width=820&height=75&lines=Engineering+the+invisible.;Building+systems+that+connect%2C+communicate%2C+and+reason+under+constraints.)](https://vandan-portfolio-website-one.vercel.app/)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&multiline=true&repeat=false&width=800&height=80&lines=Building+invisible+infrastructure;that+holds+the+digital+world+together.)](https://git.io/typing-svg)
+<br>
+
+[![Portfolio Lab](https://img.shields.io/badge/Interactive_Lab-Portfolio-667eea?style=for-the-badge&logo=vercel&logoColor=white)](https://vandan-portfolio-website-one.vercel.app/)
+&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vandan-sharma-682536330/)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vandan.sharma06@gmail.com)
+&nbsp;
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Vanam_56)
 
 </div>
 
 <br>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-<!--                               DAILY BHAGAVAD GITA VERSE                                          -->
+<!--                                     BHAGAVAD GITA 2.47                                           -->
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-
-<br>
-
 <table>
 <tr>
 <td align="center" width="800">
@@ -41,20 +38,13 @@
 
 <img src="https://img.shields.io/badge/अध्याय_2_•_श्लोक_47-764ba2?style=flat-square&labelColor=0d1117"/>
 
-<br><br>
-
 ### कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। <br> मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥
 
-<br>
-
-> **"You have the right to work only, but never to its returns. Let not the rewards of action be your motive, nor let your attachment be to inaction."**
-
-<br>
+> *"You have the right to work only, never to its fruits. Let not the reward be your motive, nor let your attachment be to inaction."*
 
 </td>
 </tr>
 </table>
-
 </div>
 
 <br>
@@ -62,12 +52,12 @@
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-<!--                                      ABOUT ME                                                    -->
+<!--                                          ABOUT                                                   -->
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-## 👨‍💻 About Me
+## 🧭 About
 
 </div>
 
@@ -75,29 +65,34 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 Philosophy
+### 🧠 Approach
 
-I don't build apps — I build **infrastructure**.
+I build research-driven systems where **constraints shape the architecture** — whether that constraint is a severed network, a noisy acoustic channel, a `1 MiB` memory ceiling, or a 64-byte cache line.
 
-While most chase the next framework, I descend into the depths where **bits become truth**, where **cache lines determine destiny**, where **memory barriers are laws of physics**.
+My work sits at the intersection of:
+- **Distributed & Cryptographic Infrastructure** — local-first replication, Raft consensus, tamper-evident provenance DAGs
+- **Applied AI & Program Synthesis** — SMT-verified search pruning, model compression, causal inference
+- **Quantitative & Signal Systems** — systematic alpha research, low-latency engines, software-defined DSP
 
-My philosophy: *If you can't explain the memory layout, you don't understand the system.*
-
-**Target:** Systems/Infrastructure roles at Google, Jane Street, Citadel, Databricks, NVIDIA
+*Built with curiosity. Tested against reality.*
 
 </td>
 <td width="50%" valign="top">
 
-### ⚡ Current Status
+### ⚡ Snapshot
 
 ```yaml
-📍 Location: Pune, India (UTC+5:30)
-🎓 Education: B.Tech CSE (AI & ML) @ VIT Pune
-💼 Status: Open for Internships
-🎯 Focus: Distributed Systems, HFT, Lock-Free
-📚 Reading: "Designing Data-Intensive Applications"
-✅ Completed: Titan · Vajra · HFT Stack
-☕ Fuel: Endless chai
+location:  Pune, India (UTC+5:30)
+education: B.Tech CSE (AI & ML), VIT Pune
+           CGPA 8.9/10 (2024 – 2028)
+role:      Research Consultant @ WorldQuant BRAIN
+           (Promoted from Gold Level · Jun 2026 – Present)
+research:  IEEE WiCOMM 2026 · iJRASET '25
+patent:    GreenLoop Smart Composting Unit (2026)
+benchmark: OpenAI Parameter Golf — Global Rank 20
+lab:       vandan-portfolio-website-one.vercel.app
+status:    Open to Systems / Quant / AI Research Internships
+fuel:      Endless chai
 ```
 
 </td>
@@ -109,354 +104,284 @@ My philosophy: *If you can't explain the memory layout, you don't understand the
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-<!--                                     TECH STACK                                                   -->
+<!--                             RESEARCH, PATENTS & MILESTONES                                       -->
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-## 🛠️ Tech Arsenal
-
-<br>
-
-[![My Skills](https://skillicons.dev/icons?i=rust,cpp,go,python,java,typescript&theme=dark)](https://skillicons.dev)
-
-<br>
-
-[![My Skills](https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,gcp,redis,postgres,git&theme=dark)](https://skillicons.dev)
-
-<br><br>
-
-| Domain | Technologies |
-|:---:|:---|
-| **🔧 Systems** | Tokio, Async Rust, Lock-Free DS, LMAX Disruptor, Raft Consensus, WAL Engines |
-| **💾 Storage** | PostgreSQL, Redis, HNSW, LSM Trees, B+ Trees, RocksDB |
-| **☁️ Infrastructure** | Docker, Kubernetes, gRPC, AWS, GCP, Linux, io_uring |
-| **🧠 ML/DL** | PyTorch, CUDA, TensorFlow, scikit-learn |
+## 🏆 Research, Patents & Milestones
 
 </div>
+
+| Milestone | Highlight |
+|:---|:---|
+| **📈 WorldQuant BRAIN** | **Research Consultant** (promoted from Gold Level, Jun 2026 – Present). Eligible to deploy live alpha signals to WorldQuant's **$10B+ AUM** systematic trading infrastructure; led Team *VaNam* to **Top 20% globally** in IQC 2026 Stage 1. |
+| **📡 IEEE WiCOMM 2026** | **Accepted Research Paper (Paper 161)** — *Whisper-Net: Covert Near-Ultrasonic Software-Defined Acoustic Communication* (6-author team). |
+| **🗜️ OpenAI Parameter Golf** | **Global Rank 20 (peak · Record Track)** · Score `1.2392` — compressed a `26.5M`-parameter language model to **`10.9 MB`** using Quantization-Aware Training (QAT) & Zstandard. |
+| **📜 Published Patent (2026)** | **GreenLoop** — IoT-enabled smart composting unit featuring ESP32 telemetry, sensor fusion, and a real-time monitoring dashboard. |
+| **📄 Published Paper (Nov 2025)** | **Predictive Cursor System** — adaptive UI prediction engine published in *iJRASET*, Vol. 12. |
 
 <br>
 
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-<!--                                   FLAGSHIP PROJECTS                                              -->
+<!--                                   SELECTED SYSTEMS                                               -->
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-## 🏗️ Flagship Projects
+## 🏗️ Selected Systems
 
-### 🔗 [Complete HFT Stack — devwizard-vandan.github.io/HFT-Stack](https://devwizard-vandan.github.io/HFT-Stack/)
-*Titan + Vajra together — one architecture, one story.*
+*Explore interactive 3D/2D system specimens and full case studies at [**vandan-portfolio-website-one.vercel.app**](https://vandan-portfolio-website-one.vercel.app/)*
 
 </div>
 
 <br>
 
 <!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
-<!--                                        VAJRA                                                     -->
+<!--                                        01. INDRA                                                 -->
 <!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
 
-<div align="center">
+### 01 · 🌩️ Project INDRA — Sovereign Local-First Distributed Replication Runtime
 
-### ⚔️ VAJRA — Distributed Vector Database
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Radix--16_Merkle_DAG-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/SQLite_WAL-764ba2?style=flat-square"/> <img src="https://img.shields.io/badge/467_Tests_Passing-238636?style=flat-square"/>
 
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/Raft_Consensus-667eea?style=for-the-badge"/> <img src="https://img.shields.io/badge/HNSW_Index-764ba2?style=for-the-badge"/>
+> *"Connection is optional. Consistency isn't."*
 
-</div>
+A zero-cloud, local-first replication runtime built to preserve cryptographically signed operations across arbitrary disconnections and reconcile state automatically when connectivity returns.
 
-<br>
-
-> **The Question:** *How do machines agree on truth when any can fail at any moment?*
-
-<br>
+- **Multi-Institution Scale:** Architected for **12 institutions (48 edge nodes)**, achieving a **91.7% operational cost reduction** vs. cloud-dependent alternatives.
+- **Core Mechanisms:** Radix-16 Merkle DAG anti-entropy, crash-safe binary WAL framing, BLAKE3 content addressing, Ed25519 operation signing, and DTN store-and-forward mesh sync.
 
 <details>
-<summary><b>📐 View Architecture Diagram</b></summary>
-<br>
-
-```mermaid
-flowchart TB
-    subgraph Cluster["⚔️ VAJRA CLUSTER"]
-        direction TB
-        
-        subgraph Node1["Node 1 (LEADER)"]
-            R1[Raft Engine]
-            W1[WAL]
-            H1[HNSW Index]
-            R1 --> W1 --> H1
-        end
-        
-        subgraph Node2["Node 2 (FOLLOWER)"]
-            R2[Raft Engine]
-            W2[WAL]
-            H2[HNSW Index]
-            R2 --> W2 --> H2
-        end
-        
-        subgraph Node3["Node 3 (FOLLOWER)"]
-            R3[Raft Engine]
-            W3[WAL]
-            H3[HNSW Index]
-            R3 --> W3 --> H3
-        end
-        
-        Node1 <-->|AppendEntries| Node2
-        Node1 <-->|AppendEntries| Node3
-        Node2 <-->|RequestVote| Node3
-    end
-    
-    Client([Client]) -->|gRPC| Node1
-    
-    style Node1 fill:#667eea,color:#fff
-    style Node2 fill:#764ba2,color:#fff
-    style Node3 fill:#764ba2,color:#fff
-    style Client fill:#f093fb,color:#000
-```
-
-</details>
-
-<details>
-<summary><b>📋 Technical Specifications</b></summary>
-<br>
-
-| Layer | Component | Implementation |
-|:---:|:---|:---|
-| **Consensus** | Leader Election | Raft with randomized timeouts, PreVote protocol |
-| **Consensus** | Log Replication | Pipelined AppendEntries with backpressure |
-| **Storage** | WAL | Append-only, fsync on commit, segment compaction |
-| **Storage** | Snapshots | Incremental with copy-on-write |
-| **Index** | Vector Search | Custom HNSW (M=16, ef=200) |
-| **Performance** | Recall | ~99% Recall@1 at sub-ms p99 |
-| **Testing** | Chaos | Network partitions, leader kills, disk failures |
-
-</details>
-
-<details>
-<summary><b>🔢 Mathematical Proof: Log Matching</b></summary>
-<br>
-
-<!-- FIX: Removed double-backslashes (\\) — they were escaping the LaTeX commands and would render literally -->
-$$\large \forall \, i > 0 : \quad \text{log}[i].\text{term} = \text{peer}[i].\text{term} \implies \text{log}[0..i] \equiv \text{peer}[0..i]$$
-
-*If two logs agree on the term at index i, they are identical for all preceding entries.*
-
-</details>
-
-<br>
-
-<div align="center">
-
-[![Demo](https://img.shields.io/badge/🌐_Live_Demo-667eea?style=for-the-badge)](https://devwizard-vandan.github.io/Vajra)
-[![Vajra](https://img.shields.io/badge/🔗_View_Repository-Vajra-667eea?style=for-the-badge)](https://github.com/DevWizard-Vandan/Vajra)
-
-</div>
-
-<br>
-
----
-
-<br>
-
-<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
-<!--                                        TITAN                                                     -->
-<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
-
-<div align="center">
-
-### ⚡ TITAN — Ultra Low-Latency Matching Engine
-
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/12.8M_matches%2Fsec-00ff00?style=for-the-badge"/> <img src="https://img.shields.io/badge/P99:_200ns-f093fb?style=for-the-badge"/>
-
-</div>
-
-<br>
-
-A single-threaded, lock-free HFT-style matching engine designed around **cache locality** and **zero-allocation hot paths**.
-
-<br>
-
-<div align="center">
-
-| Metric | Target | **Achieved** |
-|:---:|:---:|:---:|
-| Insert Throughput | 1M/sec | **12.6M/sec** |
-| Match Throughput | 1M/sec | **12.8M/sec** |
-| P50 Latency | <20μs | **0ns** |
-| P99 Latency | <100μs | **200ns** |
-
-</div>
-
-<br>
-
-<details>
-<summary><b>📐 Architecture</b></summary>
+<summary><b>📐 Architecture Overview</b></summary>
 <br>
 
 ```mermaid
 flowchart LR
-    subgraph Network["Network Layer"]
-        N1[Thread 1]
-        N2[Thread 2]
-        N3[Thread N]
+    subgraph EdgeA["Edge Node A (Offline-Capable)"]
+        WAL_A["Crash-Safe Binary WAL<br/>SQLite WAL"]
+        DAG_A["Radix-16 Merkle DAG<br/>BLAKE3 + Ed25519"]
+        WAL_A --> DAG_A
     end
-    
-    subgraph Core["Core 0 - ISOLATED"]
-        RB[("🔥 RING BUFFER\\n64K slots\\nLock-Free SPSC")]
-        
-        subgraph ME["Matching Engine"]
-            LOB["📊 Order Book"]
-            BID["BID SIDE\\nMax-Heap"]
-            ASK["ASK SIDE\\nMin-Heap"]
-            LOB --> BID
-            LOB --> ASK
-        end
-        
-        RB --> ME
+
+    subgraph Mesh["DTN Store-and-Forward Mesh"]
+        SYNC["Merkle Anti-Entropy<br/>Delta Reconciliation"]
     end
-    
-    subgraph Output["Output"]
-        MD["📡 Market Data\\nZero-Copy Multicast"]
+
+    subgraph EdgeB["Edge Node B (Peer Institution)"]
+        DAG_B["Radix-16 Merkle DAG<br/>Signed Op Verification"]
+        WAL_B["Local State Store"]
+        DAG_B --> WAL_B
     end
-    
-    N1 & N2 & N3 --> RB
-    ME --> MD
-    
-    style RB fill:#f093fb,color:#000
-    style ME fill:#667eea,color:#fff
-    style MD fill:#764ba2,color:#fff
+
+    DAG_A <-->|Intermittent Link| SYNC
+    SYNC <-->|Signed Deltas| DAG_B
+
+    style EdgeA fill:#161b22,stroke:#667eea,color:#fff
+    style Mesh fill:#161b22,stroke:#f093fb,color:#fff
+    style EdgeB fill:#161b22,stroke:#764ba2,color:#fff
 ```
 
 </details>
 
-<details>
-<summary><b>🔧 Design Decisions</b></summary>
+<!-- TODO: Replace the Repository link below with your exact INDRA repo URL -->
+[![Case Study](https://img.shields.io/badge/🌐_Interactive_Case_Study-667eea?style=for-the-badge)](https://vandan-portfolio-website-one.vercel.app/)
+[![Repo](https://img.shields.io/badge/🔗_View_Code-161b22?style=for-the-badge&logo=github)](https://github.com/DevWizard-Vandan?tab=repositories)
+
 <br>
 
-| Technique | Implementation |
-|:---|:---|
-| **LMAX Disruptor** | Lock-free SPSC ring buffer, 128B cache-line padding |
-| **Cache Alignment** | 64B Order struct = 1 cache line exactly |
-| **Fixed-Point Math** | `Price(u64)`, `Quantity(u64)` — no floats |
-| **Zero Allocation** | Pre-allocated `OrderPool` (1M orders) |
-| **CPU Isolation** | Single-threaded core, `SCHED_FIFO`, no context switches |
-| **Latency Tracking** | HdrHistogram with RDTSC timing |
+---
+
+<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
+<!--                                     02. KARYAPHALA                                               -->
+<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
+
+### 02 · ⚖️ Project Kāryaphala — Cryptographic Evidence Layer for Autonomous AI Agents
+
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/AWS_Nitro_Enclaves-764ba2?style=flat-square"/> <img src="https://img.shields.io/badge/RFC_6962_Merkle_DAG-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/Causal_Inference_(DiD)-f093fb?style=flat-square"/>
+
+> *"Trace the consequence. Question the evidence."*
+
+A signed provenance and causal verification layer for autonomous AI agent transactions — engineered with formal verification principles, dispute handling, and an explicit ability to **abstain** when evidence is statistically insufficient.
+
+- **Tamper-Proof Provenance:** Integrates Ed25519 signing chains, RFC 6962 Merkle DAGs, append-only audit logs, and modeled **AWS Nitro Enclave PCR attestation**.
+- **Causal Analytics Cockpit:** Real-time telemetry visualization paired with a Difference-in-Differences (DiD) causal inference engine enforcing strict `p ≤ 0.009` null rejection.
+
+<details>
+<summary><b>📐 Evidence & Causal Pipeline</b></summary>
+<br>
+
+```mermaid
+flowchart LR
+    OB["1. Obligation"] --> ACT["2. Agent Action<br/>Ed25519 Signed"]
+    ACT --> OBS["3. Observation<br/>RFC 6962 Merkle DAG"]
+    OBS --> ATT["4. Enclave Attestation<br/>AWS Nitro PCR Model"]
+    ATT --> CI["5. Causal Engine (DiD)<br/>Strict p ≤ 0.009"]
+    CI -->|Verified| VER["Signed Verdict"]
+    CI -->|Insufficient / Contradicted| ABS["Explicit Abstention"]
+
+    style ACT fill:#667eea,color:#fff
+    style OBS fill:#764ba2,color:#fff
+    style CI fill:#f093fb,color:#000
+```
 
 </details>
 
-<br>
-
-<div align="center">
-
-*When latency is the product, every nanosecond is a design decision.*
-
-<br>
-
-[![Demo](https://img.shields.io/badge/🌐_Live_Demo-f093fb?style=for-the-badge)](https://devwizard-vandan.github.io/Titan)
-[![Titan](https://img.shields.io/badge/🔗_View_Repository-Titan-f093fb?style=for-the-badge)](https://github.com/DevWizard-Vandan/Titan)
-
-</div>
+<!-- TODO: Replace the Repository link below with your exact Kāryaphala repo URL -->
+[![Case Study](https://img.shields.io/badge/🌐_Interactive_Case_Study-764ba2?style=for-the-badge)](https://vandan-portfolio-website-one.vercel.app/)
+[![Repo](https://img.shields.io/badge/🔗_View_Code-161b22?style=for-the-badge&logo=github)](https://github.com/DevWizard-Vandan?tab=repositories)
 
 <br>
 
 ---
 
+<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
+<!--                                     03. DCPA -> PRAXIS                                           -->
+<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
+
+### 03 · 🧬 DCPA → PRAXIS (ATAI) — Proof-Directed Program Synthesis & Representation Learning
+
+<img src="https://img.shields.io/badge/100%25_Safe_Rust-000000?style=flat-square&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/cvc5_SMT_Verified-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/82.9%25_Search_Pruning-f093fb?style=flat-square"/> <img src="https://img.shields.io/badge/Memory_<1_MiB-764ba2?style=flat-square"/>
+
+> *"When search fails, change the representation."*
+
+A research progression from proof-directed program synthesis in `100% safe Rust` to representation learning in bounded, interactive microworlds.
+
+- **Sound Pruning Under Strict Bounds:** Discovers domain reductions under a strict **`1 MiB` memory ceiling**, achieving **82.9% search space pruning** (`275` vs. `1,609` evaluations) with **zero unsound pruning**, formally verified against the `cvc5` SMT solver (SyGuS 2.1 / Regular Tree Grammars).
+- **AGI-Adjacent Reasoning:** Extends into **ARC-AGI-2** grid representation inference (connected components, structural perception) and interactive microworlds (PRAXIS).
+
+<!-- TODO: Replace the Repository link below with your exact DCPA / PRAXIS repo URL -->
+[![Case Study](https://img.shields.io/badge/🌐_Interactive_Case_Study-f093fb?style=for-the-badge)](https://vandan-portfolio-website-one.vercel.app/)
+[![Repo](https://img.shields.io/badge/🔗_View_Code-161b22?style=for-the-badge&logo=github)](https://github.com/DevWizard-Vandan?tab=repositories)
+
 <br>
 
-<!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-<!--                                    THE DUALITY                                                   -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
+---
 
-<div align="center">
+<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
+<!--                                 04. WHISPER-NET & LITHOS                                         -->
+<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
 
-### 🎭 The Duality
+### 04 · 📡 Whisper-Net & LITHOS — Acoustic & Adaptive Physical-Medium Communications
 
-| | **VAJRA** | **TITAN** |
-|:---|:---:|:---:|
-| **Constraint** | Network-bound | CPU-bound |
-| **Problem** | Consensus correctness | Performance correctness |
-| **State** | Distributed | Local |
-| **Concurrency** | Async Rust (Tokio) | Lock-free primitives |
-| **Failure Mode** | Partitions, crashes | Cache misses, branch misprediction |
+<img src="https://img.shields.io/badge/IEEE_WiCOMM_2026-Paper_161-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/OFDM_%2F_FSK_%2F_BPSK-764ba2?style=flat-square"/> <img src="https://img.shields.io/badge/Reed--Solomon_%2B_Viterbi-f093fb?style=flat-square"/>
+
+> *"A message hidden in sound. Learn the channel, recover the signal."*
+
+- **Whisper-Net (*Accepted · IEEE WiCOMM 2026*):** Covert near-ultrasonic software-defined acoustic communication combining layered encryption, adaptive OFDM/FSK modulation, Reed–Solomon FEC, and psychoacoustic masking.
+- **LITHOS:** Adaptive physical-medium modem exploring channel sounding, synchronization, MMSE/DFE equalization, and Viterbi decoding over distorted channels with WAV loopback verification.
+
+<!-- TODO: Replace the Repository link below with your exact Whisper-Net / LITHOS repo URL -->
+[![Research & Case Study](https://img.shields.io/badge/🌐_Research_%26_Case_Study-667eea?style=for-the-badge)](https://vandan-portfolio-website-one.vercel.app/)
+[![Repo](https://img.shields.io/badge/🔗_View_Code-161b22?style=for-the-badge&logo=github)](https://github.com/DevWizard-Vandan?tab=repositories)
 
 <br>
 
-*Together, they prove complete mastery of systems infrastructure—*
-*from the datacenter to the cache line.*
+---
 
-*Now unified as a complete HFT stack — [devwizard-vandan.github.io/HFT-Stack](https://devwizard-vandan.github.io/HFT-Stack/)*
+<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
+<!--                                 05. HFT STACK (TITAN + VAJRA)                                    -->
+<!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
 
-</div>
+### 05 · ⚡ Titan + ⚔️ Vajra — Complete HFT & Distributed Storage Stack
+
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/> <img src="https://img.shields.io/badge/12.8M_matches%2Fsec-667eea?style=flat-square"/> <img src="https://img.shields.io/badge/P99:_~200ns-f093fb?style=flat-square"/> <img src="https://img.shields.io/badge/Raft_%2B_HNSW_%2B_WAL-764ba2?style=flat-square"/>
+
+Two complementary first-principles Rust engines spanning both extremes of systems infrastructure — from the datacenter to the 64-byte cache line.
+
+| Dimension | **⚔️ VAJRA** *(Distributed Vector DB)* | **⚡ TITAN** *(HFT Matching Engine)* |
+|:---|:---|:---|
+| **Constraint** | Network-bound · Consensus correctness | CPU-bound · Cache-line performance |
+| **Core Architecture** | Raft (PreVote, pipelined AppendEntries), fsync WAL, CoW snapshots, custom HNSW (`M=16, ef=200`) | Lock-free SPSC LMAX Disruptor ring buffer (128B padded), 64B cache-aligned Order struct, pre-allocated pool, fixed-point `u64` math |
+| **Concurrency** | Async Rust (Tokio) + gRPC | Isolated single-core (`SCHED_FIFO`) + RDTSC / HdrHistogram |
+| **Benchmarks** | ~99% Recall@1 at sub-ms P99 · Chaos-tested | **12.6M inserts/sec** · **12.8M matches/sec** · **~200ns P99** |
+
+<details>
+<summary><b>📐 Architecture Diagrams (Vajra + Titan) & Raft Log Matching Invariant</b></summary>
+<br>
+
+```mermaid
+flowchart LR
+    subgraph Titan["⚡ TITAN (Core 0 Isolated)"]
+        RB["Ring Buffer<br/>64K Lock-Free SPSC"] --> LOB["Limit Order Book<br/>Zero-Alloc Hot Path"] --> MD["Zero-Copy<br/>Multicast Feed"]
+    end
+
+    subgraph Vajra["⚔️ VAJRA (Raft Cluster)"]
+        L["Leader<br/>Raft → WAL → HNSW"] <-->|AppendEntries| F1["Follower 1"]
+        L <-->|AppendEntries| F2["Follower 2"]
+    end
+
+    MD -.->|Market Embeddings| L
+
+    style RB fill:#f093fb,color:#000
+    style LOB fill:#667eea,color:#fff
+    style L fill:#667eea,color:#fff
+    style F1 fill:#764ba2,color:#fff
+    style F2 fill:#764ba2,color:#fff
+```
+
+$$\forall \, i > 0 : \quad \text{log}[i].\text{term} = \text{peer}[i].\text{term} \implies \text{log}[0..i] \equiv \text{peer}[0..i]$$
+
+</details>
+
+[![HFT Stack](https://img.shields.io/badge/🌐_Unified_HFT_Stack-667eea?style=for-the-badge)](https://devwizard-vandan.github.io/HFT-Stack/)
+[![Titan](https://img.shields.io/badge/⚡_Titan_Repo-f093fb?style=for-the-badge)](https://github.com/DevWizard-Vandan/Titan)
+[![Vajra](https://img.shields.io/badge/⚔️_Vajra_Repo-764ba2?style=for-the-badge)](https://github.com/DevWizard-Vandan/Vajra)
 
 <br>
 
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-<!--                                   OTHER PROJECTS                                                 -->
+<!--                                      THE WORKBENCH                                               -->
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-## 📦 Other Projects
+## 🧪 From the Workbench
 
 </div>
 
-<br>
-
-<div align="center">
-<table>
-<tr>
-<td align="center" width="25%">
-<b>MiniDrive</b><br>
-<sub>Hybrid cloud storage</sub><br>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white"/>
-</td>
-<td align="center" width="25%">
-<b>Predictive Cursor</b><br>
-<sub>ML Research • Published</sub><br>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/DOI-238636?style=flat-square"/>
-</td>
-<td align="center" width="25%">
-<b>FixLoop</b><br>
-<sub>AI VS Code Extension</sub><br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-</td>
-<td align="center" width="25%">
-<b>WhisperLink</b><br>
-<sub>P2P Privacy Messaging</sub><br>
-<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
-<img src="https://img.shields.io/badge/Offline-161b22?style=flat-square"/>
-</td>
-</tr>
-</table>
-</div>
+| Project | Domain | Summary |
+|:---|:---|:---|
+| [**Advaita**](https://github.com/DevWizard-Vandan/advaita-docs) | Hardware-Aware AI | AIMC Compiler SDK & hardware-aware benchmark suite |
+| [**Ritam**](https://github.com/DevWizard-Vandan/ritam) | Quantitative AI | Self-improving multi-agent system for Nifty 50 forecasting (sentiment, analog matching, RL) |
+| [**TRIYANTRA**](https://vandan-portfolio-website-one.vercel.app/) | Native Inference | Low-overhead native ML inference runtime |
+| [**MAHAKAL**](https://vandan-portfolio-website-one.vercel.app/) | Efficient Compute | High-efficiency computational kernel experiments |
+| [**Siren-Zip**](https://vandan-portfolio-website-one.vercel.app/) | Neural Compression | Learned compression experiments |
+| [**MATRA**](https://vandan-portfolio-website-one.vercel.app/) | Mobile Perception | Edge sensing & on-device perception |
+| [**Predictive Cursor**](https://github.com/DevWizard-Vandan/Predictive-Cursor-Behaviour) | Published ML Research | Adaptive UI intent-prediction engine (*iJRASET*, Vol. 12, Nov. 2025) |
 
 <br>
 
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-<!--                                   ACHIEVEMENTS                                                   -->
+<!--                                      TECH ARSENAL                                                -->
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-## 🏆 Recognition
+## 🛠️ Technical Stack
 
 <br>
 
-<img src="https://img.shields.io/badge/NVIDIA-Developer_Program-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Cloud-Arcade_Legend-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+[![Languages](https://skillicons.dev/icons?i=rust,cpp,c,python,ts,java&theme=dark)](https://skillicons.dev)
+
+<br>
+
+[![Infrastructure](https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,gcp,postgres,sqlite,redis,pytorch,git&theme=dark)](https://skillicons.dev)
 
 <br><br>
 
-<img src="https://img.shields.io/badge/GirlScript_Summer_of_Code-Contributor-FF6B35?style=flat-square"/>
-<img src="https://img.shields.io/badge/Perplexity-Campus_Partner-20808D?style=flat-square"/>
+| Domain | Stack & Primitives |
+|:---|:---|
+| **🔧 Systems & Distributed** | Rust (Tokio, Lock-Free DS, LMAX Disruptor), C/C++, Raft Consensus, Local-First CRDTs, SQLite WAL, Binary WAL Framing, `io_uring`, gRPC |
+| **🔐 Verification & Provenance** | `cvc5` SMT Solver, SyGuS 2.1, Regular Tree Grammars, Radix-16 & RFC 6962 Merkle DAGs, BLAKE3, Ed25519, AWS Nitro Enclaves |
+| **🧠 AI / ML & Quant** | PyTorch, Transformer Compression (QAT, Zstandard), Quantitative Factor Modeling, Causal Inference (DiD), Vector Search (HNSW), Econometrics |
+| **📡 Signal & Data** | DSP (OFDM, FSK, BPSK, MMSE/DFE, Viterbi, Reed–Solomon), PostgreSQL, DuckDB, Redis, Docker, Kubernetes, AWS, GCP |
 
 </div>
 
@@ -465,12 +390,19 @@ flowchart LR
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-<!--                                    GITHUB STATS                                                  -->
+<!--                                    GITHUB ANALYTICS                                              -->
 <!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-## 📊 GitHub Analytics
+## 📊 Activity & Analytics
+
+<br>
+
+<!--START_SECTION:activity-->
+1. 🚀 Published release [Advaita AIMC Compiler SDK v1.0.0 - Hardware-Aware Benchmarks final](https://github.com/DevWizard-Vandan/advaita-docs/releases/tag/v1.0.1) in [DevWizard-Vandan/advaita-docs](https://github.com/DevWizard-Vandan/advaita-docs)
+2. 🚀 Published release [Advaita AIMC Compiler SDK v1.0.0 - Hardware-Aware Benchmarks](https://github.com/DevWizard-Vandan/advaita-docs/releases/tag/v1.0.0) in [DevWizard-Vandan/advaita-docs](https://github.com/DevWizard-Vandan/advaita-docs)
+<!--END_SECTION:activity-->
 
 <br>
 
@@ -478,17 +410,8 @@ flowchart LR
 
 <br><br>
 
-<!-- NOTE: This block is auto-updated by the jamesgeorge007/github-activity-readme GitHub Action.
-     Make sure the workflow is enabled in this repo, otherwise this will remain stale. -->
-<!--START_SECTION:activity-->
-1. 🚀 Published release [Advaita AIMC Compiler SDK v1.0.0 - Hardware-Aware Benchmarks final](https://github.com/DevWizard-Vandan/advaita-docs/releases/tag/v1.0.1) in [DevWizard-Vandan/advaita-docs](https://github.com/DevWizard-Vandan/advaita-docs)
-2. 🚀 Published release [Advaita AIMC Compiler SDK v1.0.0 - Hardware-Aware Benchmarks](https://github.com/DevWizard-Vandan/advaita-docs/releases/tag/v1.0.0) in [DevWizard-Vandan/advaita-docs](https://github.com/DevWizard-Vandan/advaita-docs)
-<!--END_SECTION:activity-->
-
-<br><br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=DevWizard-Vandan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&include_all_commits=true&count_private=true" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevWizard-Vandan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&text_color=c9d1d9&langs_count=8" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=DevWizard-Vandan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&include_all_commits=true&count_private=true" height="175"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevWizard-Vandan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&text_color=c9d1d9&langs_count=8" height="175"/>
 
 <br><br>
 
@@ -496,68 +419,11 @@ flowchart LR
 
 <br><br>
 
-<img src="https://github-profile-trophy.vercel.app/?username=DevWizard-Vandan&theme=discord&no-frame=true&no-bg=true&margin-w=4&column=7"/>
-
-<br><br>
-
-<!-- NOTE: Snake SVG is generated by a GitHub Actions workflow.
-     Ensure the workflow is active in DevWizard-Vandan/DevWizard-Vandan repo, else this is a broken image. -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DevWizard-Vandan/DevWizard-Vandan/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevWizard-Vandan/DevWizard-Vandan/output/github-snake.svg"/>
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/DevWizard-Vandan/DevWizard-Vandan/output/github-snake-dark.svg" width="95%"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/DevWizard-Vandan/DevWizard-Vandan/output/github-snake-dark.svg" width="95%"/>
 </picture>
-
-</div>
-
-<br>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-<!--                                      CONNECT                                                     -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-## 🤝 Let's Connect
-
-<br>
-
-<!-- FIX: Verify this LinkedIn profile ID (682536330) is correct — the deleted duplicate section had a different ID (682536230) -->
-<a href="https://www.linkedin.com/in/vandan-sharma-682536330/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="mailto:vandan.sharma06@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://x.com/Vanam_56">
-<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/🔥_Open_to-Systems_Internships-667eea?style=for-the-badge&labelColor=0d1117"/>
-
-</div>
-
-<br>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-<!--                                       QUOTE                                                      -->
-<!-- ═══════════════════════════════════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-### 💭 Dev Wisdom
-
-<br>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=In%20distributed%20systems%2C%20there%20are%20only%20two%20hard%20problems%3A%20guaranteed%20message%20ordering%2C%20guaranteed%20message%20ordering%2C%20and%20off-by-one%20errors.&author=Every%20Systems%20Engineer"/>
 
 </div>
 
@@ -571,19 +437,26 @@ flowchart LR
 
 <div align="center">
 
+### Have a difficult problem in mind? Let's talk.
+
 <br>
 
-<sub>
-
-*Powered by curiosity, chai, and an unhealthy obsession with cache coherency protocols.*
-
-</sub>
+[![Portfolio](https://img.shields.io/badge/Interactive_Lab-667eea?style=for-the-badge&logo=vercel&logoColor=white)](https://vandan-portfolio-website-one.vercel.app/)
+&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vandan-sharma-682536330/)
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vandan.sharma06@gmail.com)
+&nbsp;
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Vanam_56)
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=DevWizard-Vandan&style=for-the-badge&color=667eea&label=Profile+Views"/>
+<sub><i>Powered by curiosity, chai, and systems that don't flinch under constraints.</i></sub>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=DevWizard-Vandan&style=flat-square&color=667eea&label=Profile+Views"/>
 
 </div>
 
-<!-- FIX: Removed the stray </div> that was here with no matching opening tag -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,25:764ba2,50:f093fb,75:764ba2,100:667eea&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,25:764ba2,50:f093fb,75:764ba2,100:667eea&height=115&section=footer"/>
