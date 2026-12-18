@@ -404,7 +404,7 @@ Adaptive program synthesis engine in `100% safe Rust` operating under a strict `
 <br>
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Advaita AIMC Compiler SDK v1.0.0 - Hardware-Aware Benchmarks final](https://github.com/DevWizard-Vandan/advaita-docs/releases/tag/v1.0.1) in [DevWizard-Vandan/advaita-docs](https://github.com/DevWizard-Vandan/advaita-docs)
+1. 🚀 Published release [StegaLight v0.1.0 - Initial Open Source Release](https://github.com/DevWizard-Vandan/stegalight/releases/tag/v0.1.0) in [DevWizard-Vandan/stegalight](https://github.com/DevWizard-Vandan/stegalight)
 2. 🚀 Published release [Advaita AIMC Compiler SDK v1.0.0 - Hardware-Aware Benchmarks](https://github.com/DevWizard-Vandan/advaita-docs/releases/tag/v1.0.0) in [DevWizard-Vandan/advaita-docs](https://github.com/DevWizard-Vandan/advaita-docs)
 <!--END_SECTION:activity-->
 
