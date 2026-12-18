@@ -7,12 +7,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,25:764ba2,50:f093fb,75:764ba2,100:667eea&height=210&section=header&text=Vandan%20Sharma&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Systems%20%E2%80%A2%20Applied%20AI%20%E2%80%A2%20Distributed%20Infrastructure%20%E2%80%A2%20Quantitative%20Research&descSize=16&descAlignY=57&descColor=ffffff"/>
 
-## Vandan Sharma (DevWizard-Vandan)
-
-I study Computer Science and Engineering (AI & ML) at Vishwakarma Institute of Technology (VIT Pune). I build distributed systems and applied AI projects and work as a research consultant at WorldQuant BRAIN.
-
-[Portfolio of Vandan Sharma](https://vandan-portfolio-website-one.vercel.app/) · [Vandan Sharma on LinkedIn](https://www.linkedin.com/in/vandan-sharma-682536330/)
-
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=667EEA&center=true&vCenter=true&multiline=true&repeat=false&width=900&height=70&lines=Engineering+the+invisible.;Systems+that+connect%2C+communicate%2C+and+reason+under+constraints.)](https://vandan-portfolio-website-one.vercel.app/)
@@ -72,6 +66,10 @@ I study Computer Science and Engineering (AI & ML) at Vishwakarma Institute of T
 <td width="50%" valign="top">
 
 ### 🧠 Approach
+
+I study Computer Science and Engineering (AI & ML) at Vishwakarma Institute of Technology (VIT Pune) and publish my work as **Vandan Sharma (DevWizard-Vandan)**.
+
+[Portfolio](https://vandan-portfolio-website-one.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/vandan-sharma-682536330/)
 
 I build research-driven systems where **constraints shape the architecture** — whether that constraint is a severed network, a noisy acoustic channel, analog crossbar noise, a `1 MiB` memory ceiling, or a 64-byte cache line.
 
@@ -146,6 +144,16 @@ fuel:      Endless chai
 </div>
 
 <br>
+
+### 💡 StegaLight — Optical Screen Watermarking
+
+My flagship open-source project. StegaLight embeds low-visibility watermarks on screens and helps authorized investigators trace a later photo or video to an enrolled source.
+
+[GitHub repository](https://github.com/DevWizard-Vandan/stegalight) · [Interactive case study](https://vandan-portfolio-website-one.vercel.app/work/stegalight)
+
+<br>
+
+---
 
 <!-- ─────────────────────────────────────────────────────────────────────────────────────────────── -->
 <!--                                        01. ADVAITA                                               -->
