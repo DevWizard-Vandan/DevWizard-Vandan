@@ -83,14 +83,15 @@ My work sits at the intersection of:
 
 ```yaml
 location:  Pune, India (UTC+5:30)
-education: B.Tech CSE (AI & ML), VIT Pune
+education: B.Tech CSE (AI & ML), Vishwakarma Institute of Technology (VIT), Pune
            CGPA 8.9/10 (2024 – 2028)
 role:      Research Consultant @ WorldQuant BRAIN
            (Promoted from Gold Level · Jun 2026 – Present)
 research:  IEEE WiCOMM 2026 · iJRASET '25 · Zenodo DOI
 patent:    GreenLoop Smart Composting Unit (2026)
 benchmark: OpenAI Parameter Golf — Global Rank 20
-lab:       vandan-portfolio-website-one.vercel.app
+portfolio: vandan-portfolio-website-one.vercel.app
+linkedin: https://www.linkedin.com/in/vandan-sharma-682536330/
 status:    Open to Systems / Quant / AI Research Internships
 fuel:      Endless chai
 ```
