@@ -70,7 +70,6 @@
 I study Computer Science and Engineering (AI & ML) at Vishwakarma Institute of Technology (VIT Pune) and publish my work as **Vandan Sharma (DevWizard-Vandan)**.
 
 [Portfolio](https://vandan-portfolio-website-one.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/vandan-sharma-682536330/)
-https://vandan-portfolio-website-one.vercel.app/                     https://www.linkedin.com/in/vandan-sharma-682536330/
 I build research-driven systems where **constraints shape the architecture** — whether that constraint is a severed network, a noisy acoustic channel, analog crossbar noise, a `1 MiB` memory ceiling, or a 64-byte cache line.
 
 My work sits at the intersection of:
@@ -467,6 +466,10 @@ Adaptive program synthesis engine in `100% safe Rust` operating under a strict `
 <br><br>
 
 <sub><i>Powered by curiosity, chai, and systems that don't flinch under constraints.</i></sub>
+
+Portfolio Website: https://vandan-portfolio-website-one.vercel.app/
+Github Link: https://github.com/DevWizard-Vandan/
+Linkedin: https://www.linkedin.com/in/vandan-sharma-682536330/
 
 <br><br>
 
